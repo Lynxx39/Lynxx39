@@ -141,6 +141,7 @@
 
 | Project | What It Does | Links |
 | :--- | :--- | :--- |
+| **Ruang Likuidasi Live** | Real-time Binance Futures liquidation arena (Canvas 60fps, WebSocket, PNG share card) | [Live](https://lynxx39.github.io/ruang-likuidasi/) · [Repo](https://github.com/Lynxx39/ruang-likuidasi) |
 | **langganAN** | Interactive subscription card wallet & billing calendar | [Live](https://lynxx39.github.io/langganAN/) · [Repo](https://github.com/Lynxx39/langganAN) |
 | **patungAN** | Interactive split-bill table & receipt drawer | [Live](https://lynxx39.github.io/patungAN/) · [Repo](https://github.com/Lynxx39/patungAN) |
 | **Skin-Daily** | Skincare routine tracker & layering safety analyzer | [Live](https://skin-daily.vercel.app) · [Repo](https://github.com/Lynxx39/Skin-Daily) |
