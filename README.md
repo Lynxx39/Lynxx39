@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/Lynxx39">
-    <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=28&duration=2600&pause=1000&color=F59E0B&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Lynxx39;Full-Stack+Web+Developer;Building+Apps%2C+Games+%26+AI+Tools" alt="Lynxx39 Typing Header" />
+    <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=28&duration=2600&pause=1000&color=F59E0B&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Lynxx39;Building+Apps%2C+Games+%26+AI+Tools" alt="Lynxx39 Typing Header" />
   </a>
 
   <br />
